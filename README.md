@@ -1,5 +1,7 @@
 # Compressão Sísmica de Alto Desempenho com Autoencoder em C/OpenMP
 
+> **Status:** Trabalho em desenvolvimento pelo grupo **PaScal Suite Team** — Universidade Federal do Rio Grande do Norte (**UFRN**).
+
 Implementação, otimização e análise de escalabilidade de um **Autoencoder denso em C com OpenMP** para compressão **16x** de traços sísmicos sintéticos do modelo **Marmousi** (gerados via **Deepwave**), instrumentado e avaliado com o **PaScal Suite**.
 
 ## Visão Geral
@@ -73,8 +75,9 @@ THREADS=8 TRAIN_EPOCHS=150 BENCH_EPOCHS=20 BATCH_SIZE=64 LATENT_DIM=32 ./run_pip
 CORES_LIST=1,2,4,8 INPUTS_LIST=512,1024,2048,4096 REPS=3 ./run_pipeline.sh benchmark v2
 ```
 
-## Próximos Passos
+## Equipe
 
-* Comparar os mapas de calor de escalabilidade **v1 vs. v2** no PaScal Viewer
-* Expandir o volume de dados sísmicos e executar experimentos em núcleos físicos dedicados no cluster **NPAD**
-* Integrar os dados reconstruídos (Original vs. Autoencoder vs. PCA) em fluxos de **RTM** e **FWI** via Deepwave
+Trabalho em desenvolvimento pelo **PaScal Suite Team** na **Universidade Federal do Rio Grande do Norte (UFRN)**:
+
+* **Bruno Victor Paiva da Silva** — MSc Student (UFRN / PaScal Suite Team)
+* **Elisa Gabriela Machado Lucena** — PhD Student (UFRN / PaScal Suite Team)
