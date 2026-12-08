@@ -151,10 +151,10 @@ int main(int argc, char **argv) {
     int N          = (argc > 1) ? atoi(argv[1]) : 4096;
     int epochs     = (argc > 2) ? atoi(argv[2]) : ((env_ep && env_ep[0]) ? atoi(env_ep) : 100);
     int batch_size = (argc > 3) ? atoi(argv[3]) : ((env_bs && env_bs[0]) ? atoi(env_bs) : 64);
-    const char *arquivo = (argc > 4) ? argv[4] : "sismograma_marmousi.bin";
+    const char *env_file = getenv("AE_FILE"); const char *arquivo = (argc > 4) ? argv[4] : ((env_file && env_file[0]) ? env_file : "sismograma_marmousi.bin");
 
-    int in_dim = 512;
-    int h1     = 256;
+    const char *env_in = getenv("AE_INDIM"); int in_dim = (env_in && env_in[0]) ? atoi(env_in) : 512;
+    const char *env_h1 = getenv("AE_H1"); int h1 = (env_h1 && env_h1[0]) ? atoi(env_h1) : 256;
     int latent = (env_lat && env_lat[0]) ? atoi(env_lat) : 32;
     float lr   = 0.001f;
 

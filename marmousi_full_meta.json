@@ -1,0 +1,19 @@
+{
+  "vp_path": "deepwave/docs/marmousi_vp.bin",
+  "out_bin": "sismograma_marmousi_full.bin",
+  "ny": 751,
+  "nx": 2301,
+  "dx_m": 4.0,
+  "dt_s": 0.004,
+  "nt": 768,
+  "total_time_s": 3.072,
+  "freq_hz": 25.0,
+  "accuracy": 4,
+  "n_shots": 36,
+  "n_receivers": 384,
+  "n_traces": 13824,
+  "v_min_ms": 1500.0,
+  "v_max_ms": 5500.0,
+  "file_size_mb": 40.5,
+  "generation_time_s": 1223.77
+}
